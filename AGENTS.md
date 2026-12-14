@@ -43,7 +43,7 @@ Try to run the tests whenever making changes to the codebase, before committing 
 - The implementation should be done in TypeScript, exporting new modules from `ts/index.ts`.
 - The style should respect the `prettier` and `eslint` formatting rules defined in the project configuration.
 - The implementation should be done in a way that is compatible with the existing codebase.
-- Dependencies should be managed through `package.json`. Packages shared with the apps (`dotenv`, `fastify`, `hive-js-util` and `yonius`) are peer dependencies, also listed in the development dependencies to build and test, so keep both ranges in sync.
+- Dependencies should be managed through `package.json`, installing them with `npm` so that `package-lock.json` is kept in sync, as CI installs them with `npm ci`. Packages shared with the apps (`dotenv`, `fastify`, `hive-js-util` and `yonius`) are peer dependencies, also listed in the development dependencies to build and test, so keep both ranges in sync.
 - Narrowing a peer dependency range is a breaking change for the apps.
 
 ## Commit Messages
